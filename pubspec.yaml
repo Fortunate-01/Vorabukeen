@@ -1,0 +1,52 @@
+name: vorabukeen
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  country_picker:
+    version: ^2.0.0
+  country_state_city: ^0.1.6
+  shared_preferences: ^2.5.6
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  map_launcher: ^7.0.0
+  # flutter_spinkit: ^5.2.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_localizations:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  # fonts:
+  #   - family: Sen
+  #     fonts:
+  #       - asset: assets/fonts/Sen-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Sen-ExtraBold.ttf
+  #         weight: 800
+  #       - asset: assets/fonts/Sen-SemiBold.ttf
+  #         weight: 600
+
+  #   - family: Manrope
+  #     fonts:
+  #       - asset: assets/fonts/Manrope-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Manrope-ExtraBold.ttf
+  #         weight: 800
+  #       - asset: assets/fonts/Manrope-SemiBold.ttf
+  #         weight: 600
