@@ -322,7 +322,7 @@ class _NearbyPageState extends State<NearbyPage> {
         onPressed: onPressed,
         icon: Icon(
           label == 'Map' ? Icons.near_me : Icons.format_list_bulleted,
-          size: 17,
+          size: 15,
         ),
         label: Text(label),
         style: OutlinedButton.styleFrom(

@@ -42,7 +42,7 @@ class _BookserviceState extends State<Bookservice> {
                   // Image.asset('assets/images/logov.png', width: 36, height: 36),
                 ],
               ),
-              const SizedBox(height: 16),
+              // const SizedBox(height: 16),
               Text(
                 '1 of 2 · Booking',
                 style: TextStyle(
@@ -53,7 +53,7 @@ class _BookserviceState extends State<Bookservice> {
                   color: Color(0xff0860F5),
                 ),
               ),
-              const SizedBox(height: 8),
+              const SizedBox(height: 4),
               Text(
                 'Book Service',
                 style: TextStyle(
@@ -64,7 +64,7 @@ class _BookserviceState extends State<Bookservice> {
                   color: Color(0xff10266B),
                 ),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 4),
               Text(
                 'Confirm your booking details',
                 style: TextStyle(
@@ -77,6 +77,23 @@ class _BookserviceState extends State<Bookservice> {
                 ),
               ),
               const SizedBox(height: 32),
+              Row(
+                children: [
+                  Text(
+                    'Number of People',
+                    style: TextStyle(
+                      color: Color(0xff10266B),
+                      fontFamily: 'Inter',
+                      fontSize: 15,
+                      fontWeight: FontWeight.w600,
+                      height: 1.40,
+                    ),
+                  ),
+                  Spacer(),
+                  Container(),
+                ],
+              ),
+              const SizedBox(height: 20),
 
               SizedBox(
                 width: double.infinity,
@@ -94,11 +111,12 @@ class _BookserviceState extends State<Bookservice> {
                     ),
                   ),
                   child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       const Text(
                         'Continue to Payment',
                         style: TextStyle(
-                          fontSize: 20,
+                          fontSize: 15,
                           color: Colors.white,
                           fontFamily: 'Inter',
                           fontWeight: FontWeight.w600,
@@ -111,15 +129,18 @@ class _BookserviceState extends State<Bookservice> {
                   ),
                 ),
               ),
-              const SizedBox(height: 8),
-              Text(
-                'You’ll review and pay securely on the next step.',
-                style: TextStyle(
-                  color: Color(0xff667085),
-                  fontSize: 10,
-                  fontFamily: 'Inter',
-                  fontWeight: FontWeight.w400,
-                  fontStyle: FontStyle.normal,
+              const SizedBox(height: 10),
+
+              Center(
+                child: Text(
+                  'You’ll review and pay securely on the next step.',
+                  style: TextStyle(
+                    color: Color(0xff667085),
+                    fontSize: 10,
+                    fontFamily: 'Inter',
+                    fontWeight: FontWeight.w400,
+                    fontStyle: FontStyle.normal,
+                  ),
                 ),
               ),
             ],

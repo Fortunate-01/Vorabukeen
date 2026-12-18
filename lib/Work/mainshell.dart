@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:vorabukeen/Work/booking.dart';
+import 'package:vorabukeen/Work/message.dart';
+import 'package:vorabukeen/Work/profile.dart';
 import 'package:vorabukeen/work/home_page.dart';
 import 'package:vorabukeen/Work/nearby_page.dart';
 
@@ -15,9 +18,9 @@ class _MainShellState extends State<MainShell> {
   final List<Widget> _pages = const [
     Homepage(),
     NearbyPage(),
-    PlaceholderPage(title: 'Bookings'),
-    PlaceholderPage(title: 'Messages'),
-    PlaceholderPage(title: 'Profile'),
+    Booking(),
+    Message(),
+    Profile(),
   ];
 
   @override
@@ -96,25 +99,25 @@ class _MainShellState extends State<MainShell> {
   }
 }
 
-/// Temporary screen for tabs you have not built yet.
-class PlaceholderPage extends StatelessWidget {
-  final String title;
-  const PlaceholderPage({super.key, required this.title});
+// /// Temporary screen for tabs you have not built yet.
+// class PlaceholderPage extends StatelessWidget {
+//   final String title;
+//   const PlaceholderPage({super.key, required this.title});
 
-  @override
-  Widget build(BuildContext context) {
-    return SafeArea(
-      child: Center(
-        child: Text(
-          title,
-          style: const TextStyle(
-            color: Color(0xFF10266B),
-            fontSize: 40,
-            fontFamily: 'Inter',
-            fontWeight: FontWeight.w800,
-          ),
-        ),
-      ),
-    );
-  }
-}
+//   @override
+//   Widget build(BuildContext context) {
+//     return SafeArea(
+//       child: Center(
+//         child: Text(
+//           title,
+//           style: const TextStyle(
+//             color: Color(0xFF10266B),
+//             fontSize: 40,
+//             fontFamily: 'Inter',
+//             fontWeight: FontWeight.w800,
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
